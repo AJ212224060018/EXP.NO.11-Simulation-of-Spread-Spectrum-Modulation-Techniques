@@ -3,24 +3,24 @@
 11.Simulation of Spread Spectrum Modulation Techniques
 
 # AIM
-```
+
  To simulate the process of Direct Sequence Spread Spectrum (DSSS) modulation using Binary Phase Shift Keying (BPSK).
-```
+
 # SOFTWARE REQUIRED
-```
+
  Python (Version 3.x)
  NumPy (for numerical operations)
  Matplotlib (for plotting the graphs)
-```
+
 # ALGORITHMS
-```
+
  1. Generate random binary data.
  2. Create a PN sequence of length 8.
  3. Perform BPSK modulation on the data (0 → -1, 1 → +1).
  4. Spread the BPSK modulated signal using the PN sequence.
  5. Modulate the spread signal using a BPSK carrier.
  6. Plot the DSSS spread signal and the BPSK modulated carrier waveform.
-```
+
 # PROGRAM
 ```
 import numpy as np
